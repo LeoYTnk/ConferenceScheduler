@@ -1,0 +1,14 @@
+E:\Downloads 1T\ConferenceScheduler\obj\Debug\net8.0\ConferenceScheduler.GeneratedMSBuildEditorConfig.editorconfig
+E:\Downloads 1T\ConferenceScheduler\obj\Debug\net8.0\ConferenceScheduler.AssemblyInfoInputs.cache
+E:\Downloads 1T\ConferenceScheduler\obj\Debug\net8.0\ConferenceScheduler.AssemblyInfo.cs
+E:\Downloads 1T\ConferenceScheduler\obj\Debug\net8.0\ConferenceScheduler.csproj.CoreCompileInputs.cache
+E:\Downloads 1T\ConferenceScheduler\bin\Debug\net8.0\ConferenceScheduler.exe
+E:\Downloads 1T\ConferenceScheduler\bin\Debug\net8.0\ConferenceScheduler.deps.json
+E:\Downloads 1T\ConferenceScheduler\bin\Debug\net8.0\ConferenceScheduler.runtimeconfig.json
+E:\Downloads 1T\ConferenceScheduler\bin\Debug\net8.0\ConferenceScheduler.dll
+E:\Downloads 1T\ConferenceScheduler\bin\Debug\net8.0\ConferenceScheduler.pdb
+E:\Downloads 1T\ConferenceScheduler\obj\Debug\net8.0\ConferenceScheduler.dll
+E:\Downloads 1T\ConferenceScheduler\obj\Debug\net8.0\refint\ConferenceScheduler.dll
+E:\Downloads 1T\ConferenceScheduler\obj\Debug\net8.0\ConferenceScheduler.pdb
+E:\Downloads 1T\ConferenceScheduler\obj\Debug\net8.0\ConferenceScheduler.genruntimeconfig.cache
+E:\Downloads 1T\ConferenceScheduler\obj\Debug\net8.0\ref\ConferenceScheduler.dll
